@@ -73,13 +73,13 @@ nav a:hover{color:var(--or)}
     <div>
       <h1>Ragil Lingga Aditya</h1>
       <div class="role">Automation QA Engineer &amp; Manual Tester</div>
-      <p>I break software on purpose so users never have to. Nearly three years testing web, mobile, desktop and PWA products, now leading an automation team that moves regression tests to Playwright.</p>
+      <p>I break software on purpose so users never have to. Nearly three years testing web, mobile, desktop and PWA products, now leading an automation team that moves Katalon suites to Playwright for web and Appium 2 + WebdriverIO for mobile.</p>
       <div class="cta">
         <a class="btn main" href="#contact">Get in touch</a>
         <a class="btn" href="https://www.linkedin.com/in/ragil-lingga-219216148/" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn" href="CV-Ragil-Lingga-Aditya.pdf" download>Download CV</a>
       </div>
-      <div class="where">Surabaya, Indonesia · <div class="where">Surabaya, Indonesia · Open to QA automation and manual testing roles</div></div>
+      <div class="where">Surabaya, Indonesia · Open to QA automation and manual testing roles</div>
     </div>
     <div class="win mono" aria-label="Illustration: a passing test run summarising Ragil's profile">
       <div class="bar"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span><span class="t">ragil.spec.ts</span></div>
@@ -119,7 +119,7 @@ nav a:hover{color:var(--or)}
       <h2>Quality is a habit, not a phase.</h2>
       <div>
         <p>I started as a manual tester and grew into automation. At PT Kita Semua Satu (Meda) I tested nine client products, from HR attendance systems to an earned wage access PWA, writing test plans, test cases and Playwright scripts along the way.</p>
-        <p>Since January 2026 I lead a three-person automation team at WISEWIRES, testing Samsung apps. We are migrating the regression suite from Katalon Studio to Playwright with TypeScript, while I run regression and sanity testing on production across multiple country sites.</p>
+        <p>Since January 2026 I lead a three-person automation team at WISEWIRES, testing Samsung apps. We are migrating our Katalon Studio suites to Playwright for web, and to Appium 2 with WebdriverIO 9, TypeScript and Mocha for mobile apps, while I run regression and sanity testing on production across multiple country sites.</p>
         <p>I study Informatics Engineering at Universitas 17 Agustus 1945 Surabaya, with a GPA of 3.55.</p>
       </div>
     </div>
@@ -162,7 +162,7 @@ nav a:hover{color:var(--or)}
         <div class="co">WISEWIRES Co. Ltd</div>
         <ul>
           <li>Lead a 3-person automation team testing Samsung apps.</li>
-          <li>Migrate the regression suite from Katalon Studio to Playwright (TypeScript).</li>
+          <li>Migrate web tests from Katalon Studio to Playwright, and mobile app tests to Appium 2 + WebdriverIO 9 (TypeScript, Mocha).</li>
           <li>Run Shop App regression and sanity testing on production across multiple country sites.</li>
         </ul>
       </article>
@@ -259,7 +259,8 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
 {
 const tests=[
  ['leads a 3-person automation team','1.2s'],
- ['migrates Katalon suites to Playwright (TS)','2.4s'],
+ ['migrates web tests to Playwright','2.4s'],
+ ['migrates app tests to Appium 2 + WDIO 9','2.1s'],
  ['runs prod regression + sanity, multi-country','0.9s'],
  ['tests web, mobile, desktop and PWA','1.1s'],
  ['tracks bugs in TestRail, Qase.io, JIRA','0.6s']
@@ -272,7 +273,7 @@ if(reduce)pe.textContent=tests.length+' passed';
 else tests.forEach((t,i)=>setTimeout(()=>pe.textContent=(i+1)+' passed',(.35+i*.35)*1000+300));
 
 const P=[
- {n:'Samsung Apps',c:'WISEWIRES',w:1,p:['Mobile','Web'],s:[2026,1],e:[2026,12],d:'Regression and sanity testing on production for Samsung apps, with suites moving from Katalon Studio to Playwright.',t:['Playwright','Katalon','Regression','Sanity']},
+ {n:'Samsung Apps',c:'WISEWIRES',w:1,p:['Mobile','Web'],s:[2026,1],e:[2026,12],d:'Regression and sanity testing on production for Samsung apps, with suites moving from Katalon Studio to Playwright (web) and Appium 2 + WebdriverIO 9 (mobile).',t:['Playwright','Appium 2','WebdriverIO','Sanity']},
  {n:'MAGAL Control Hub, Customer & Cashier',c:'Meda',p:['Web','Mobile'],s:[2025,7],e:[2026,1],d:'End-to-end flows across the admin hub, customer app and cashier app.',t:['JavaScript','End-to-end']},
  {n:'Flexpay (EWA)',c:'Meda',p:['PWA'],s:[2025,6],e:[2025,7],d:'Earned wage access PWA: withdrawal flow, offline use and install behaviour.',t:['Playwright','PWA']},
  {n:'Innovation Loyalty Management',c:'Meda',p:['Web'],s:[2024,5],e:[2025,6],d:'Admin for loyalty points, rewards, customer segmentation and dashboards.',t:['Playwright','Admin panel']},
@@ -302,7 +303,7 @@ draw();
 
 const S=[
  ['Testing',['Manual','Functional','Regression','Sanity','Exploratory','Compatibility','Test case design']],
- ['Automation',['Playwright','TypeScript','Katalon Studio','Selenium WebDriver','Python']],
+ ['Automation',['Playwright','Appium 2','WebdriverIO 9','Mocha','TypeScript','Katalon Studio','Selenium WebDriver','Python']],
  ['Tools',['TestRail','Qase.io','JIRA','Asana','Slack']],
  ['Also',['HTML','CSS','JavaScript','Flutter / Dart','Figma']]
 ];
